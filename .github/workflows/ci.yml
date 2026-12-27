@@ -1,10 +1,26 @@
 name: CI
 
 on:
+  # Build only when the app itself changes: store listing, design, tools and doc changes don't
+  # compile it. A release PR bumps manifest.xml, so it is always built. Run it by hand from the
+  # Actions tab when needed.
   push:
     branches: [main]
+    paths:
+      - 'source/**'
+      - 'resources*/**'
+      - 'manifest.xml'
+      - '*.jungle'
+      - '.github/workflows/ci.yml'
   pull_request:
     branches: [main]
+    paths:
+      - 'source/**'
+      - 'resources*/**'
+      - 'manifest.xml'
+      - '*.jungle'
+      - '.github/workflows/ci.yml'
+  workflow_dispatch:
 
 jobs:
   build:
