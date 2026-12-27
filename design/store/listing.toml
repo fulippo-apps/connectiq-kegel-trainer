@@ -524,7 +524,7 @@ countries = []
 
 [contact]
 # Shown on the listing: the address buyers may write to.
-email = "fulippo@gmail.com"
+email = "hello@fplabs.dev"
 source_url = "https://github.com/fulippo/connectiq-kegel-trainer"
 video_url = ""
 review_notifications = true
